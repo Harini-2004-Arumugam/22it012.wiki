@@ -14,6 +14,11 @@
 
 ![image](https://github.com/user-attachments/assets/925b84ec-cf48-4de1-9e34-38e1d565d2da)
 
-
-
 ![image](https://github.com/user-attachments/assets/166532af-178e-43e2-a698-29c956ee69c6)
+
+`git log`
+
+`git branch`
+
+![image](https://github.com/user-attachments/assets/826816c9-c866-4895-bb73-742ee12231f1)
+
