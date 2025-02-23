@@ -22,3 +22,10 @@
 
 ![image](https://github.com/user-attachments/assets/826816c9-c866-4895-bb73-742ee12231f1)
 
+5)push command used
+
+`git push -u orgin main`
+
+![image](https://github.com/user-attachments/assets/d514f50f-0de7-4109-bae9-8f18aa62d40e)
+
+
