@@ -54,6 +54,11 @@
 
 ![image](https://github.com/user-attachments/assets/0148911d-31e9-4174-b403-f6775eb62948)
 
+10) image for docker/getting-started
+
+![image](https://github.com/user-attachments/assets/1250665a-debf-4f23-b4ec-ee3b0049a2dc)
+
+
 
 
 
