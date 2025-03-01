@@ -74,6 +74,8 @@
 
 ![image](https://github.com/user-attachments/assets/2ea586a6-7d89-4759-9b71-d05dc68c7892)
 
+web page open on ( http://localhost:90/tutorial/)
+
 
 
 
