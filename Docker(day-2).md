@@ -9,4 +9,9 @@
 3) Docker image
 
 ![image](https://github.com/user-attachments/assets/3d7e4564-eacd-44e3-9efe-3f1bbb282654)
+
+4) Docker pull hello-world
+
+![image](https://github.com/user-attachments/assets/11577af5-7bbc-46b9-a34a-faad75d4b2f5)
+
  
