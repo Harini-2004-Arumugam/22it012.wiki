@@ -5,4 +5,8 @@
 2)Docker pull image
 
 ![image](https://github.com/user-attachments/assets/ce094cbd-956f-4a91-a24b-9122f912607e)
+
+3) Docker image
+
+![image](https://github.com/user-attachments/assets/3d7e4564-eacd-44e3-9efe-3f1bbb282654)
  
