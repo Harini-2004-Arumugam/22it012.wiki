@@ -58,6 +58,13 @@
 
 ![image](https://github.com/user-attachments/assets/1250665a-debf-4f23-b4ec-ee3b0049a2dc)
 
+11)
+
+`docker run -d docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/bdb953ea-a20e-4bc0-b794-c3f839605d6b)
+
+
 
 
 
