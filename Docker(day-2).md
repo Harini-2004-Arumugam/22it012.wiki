@@ -64,6 +64,11 @@
 
 ![image](https://github.com/user-attachments/assets/bdb953ea-a20e-4bc0-b794-c3f839605d6b)
 
+`docker ps`
+
+![image](https://github.com/user-attachments/assets/a837a4f0-2862-4137-b0d0-e83a9a0c146b)
+
+
 
 
 
