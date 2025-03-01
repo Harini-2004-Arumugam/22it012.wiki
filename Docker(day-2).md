@@ -4,6 +4,8 @@
 
 2)Docker pull image
 
+`docker pull nginx`
+
 ![image](https://github.com/user-attachments/assets/ce094cbd-956f-4a91-a24b-9122f912607e)
 
 3) Docker image
