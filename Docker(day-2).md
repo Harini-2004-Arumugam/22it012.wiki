@@ -8,10 +8,21 @@
 
 3) Docker image
 
+`docker images`
+
 ![image](https://github.com/user-attachments/assets/3d7e4564-eacd-44e3-9efe-3f1bbb282654)
 
 4) Docker pull hello-world
 
+`docker pull hello-world`
+
 ![image](https://github.com/user-attachments/assets/11577af5-7bbc-46b9-a34a-faad75d4b2f5)
+
+5) Deleting images
+
+`docker rmi nginx`
+
+![image](https://github.com/user-attachments/assets/8a290aa0-9cff-465e-9205-7407b6acf5c4)
+
 
  
