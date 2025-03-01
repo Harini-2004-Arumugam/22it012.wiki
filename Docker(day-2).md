@@ -42,6 +42,12 @@
 
 ![image](https://github.com/user-attachments/assets/e9c1ef67-685d-433a-be7e-f54e47a7ff84)
 
+8)Delete container
+
+`doker rm <container_id>`
+
+![image](https://github.com/user-attachments/assets/a3f0b28b-0887-49b5-a5c6-f48bc25d08ae)
+
 
 
 
