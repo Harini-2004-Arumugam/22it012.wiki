@@ -32,6 +32,17 @@
 
 ![image](https://github.com/user-attachments/assets/f610b205-197d-4f0b-b60a-6f6293982b65)
 
+7)Docker container
+
+`docker container ls`
+
+`docker ps`
+
+`docker ps -a`
+
+![image](https://github.com/user-attachments/assets/e9c1ef67-685d-433a-be7e-f54e47a7ff84)
+
+
 
 
  
