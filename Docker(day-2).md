@@ -68,6 +68,11 @@
 
 ![image](https://github.com/user-attachments/assets/a837a4f0-2862-4137-b0d0-e83a9a0c146b)
 
+12) local host
+
+![image](https://github.com/user-attachments/assets/1551d108-56ba-4f21-a7f8-50c68c6b254b)
+
+
 
 
 
