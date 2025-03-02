@@ -12,7 +12,10 @@ Getdetails:
 
 ![image](https://github.com/user-attachments/assets/0590ff25-b40d-483c-9640-c63c11022e20)
 
-3)Dockerfile
+3)Dockerfile created
+
+![image](https://github.com/user-attachments/assets/a2c74db9-8e26-4529-a3c7-b567035f3691)
+
 
 ![image](https://github.com/user-attachments/assets/e39ca93c-4f03-42d2-a32a-0c024c7b3ff5)
 
