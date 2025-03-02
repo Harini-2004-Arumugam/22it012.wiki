@@ -19,5 +19,10 @@ Getdetails:
 
 ![image](https://github.com/user-attachments/assets/e39ca93c-4f03-42d2-a32a-0c024c7b3ff5)
 
+4)docker images
+
+![image](https://github.com/user-attachments/assets/36912865-4c2d-493d-8d8d-781ec37cb0ae)
+
+
 
 
