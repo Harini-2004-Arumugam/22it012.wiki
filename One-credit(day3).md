@@ -1,3 +1,6 @@
 1)Hello-world python
 
 ![image](https://github.com/user-attachments/assets/78cad688-1f41-4df4-807d-64e9fd225f6f)
+
+![image](https://github.com/user-attachments/assets/235e2bec-5f05-4b78-b1d2-7c64a0c175dc)
+
