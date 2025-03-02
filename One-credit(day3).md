@@ -4,3 +4,8 @@
 
 ![image](https://github.com/user-attachments/assets/235e2bec-5f05-4b78-b1d2-7c64a0c175dc)
 
+Getdetails:
+
+![image](https://github.com/user-attachments/assets/0590ff25-b40d-483c-9640-c63c11022e20)
+
+
