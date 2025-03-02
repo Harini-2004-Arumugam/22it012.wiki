@@ -21,9 +21,9 @@ Getdetails:
 
 4)docker images
 
-5)docker login
-
 ![image](https://github.com/user-attachments/assets/36912865-4c2d-493d-8d8d-781ec37cb0ae)
+
+5)docker login
 
 ![image](https://github.com/user-attachments/assets/c252a867-d9b1-49e2-8d29-e2d7b7904e3a)
 
