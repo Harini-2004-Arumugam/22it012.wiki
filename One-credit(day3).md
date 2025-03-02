@@ -27,6 +27,19 @@ Getdetails:
 
 ![image](https://github.com/user-attachments/assets/c252a867-d9b1-49e2-8d29-e2d7b7904e3a)
 
+6)Docker push container
+
+![image](https://github.com/user-attachments/assets/e144d589-4bff-41a7-88fb-09fd8d2c574c)
+
+7)docker compose
+
+`docker compose up`
+
+![image](https://github.com/user-attachments/assets/d4fa6f0c-bb50-41c3-b727-a79c841257f4)
+
+8)`docker compose up -d`
+
+![image](https://github.com/user-attachments/assets/3cc069e7-188d-4d5e-be7e-a8a6b84b41a0)
 
 
 
